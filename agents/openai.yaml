@@ -1,0 +1,7 @@
+interface:
+  display_name: "Readability Logic Terminology Check"
+  short_description: "Strict readability and terminology audit"
+  default_prompt: "Use $readability-logic-terminology-check to audit this text for readable Chinese, logical order, terminology discipline, set and number traceability, evidence strength, and overclaiming."
+
+policy:
+  allow_implicit_invocation: true
